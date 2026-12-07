@@ -8,6 +8,19 @@
   <title>DNA Barcoding Across Taxa | Md Shamsudduha</title>
   <link rel="stylesheet" href="style.css?v=research-details-1">
   <script src="script.js" defer></script>
+  <style>
+    .barcoding-sidebar { display: grid; gap: 16px; min-width: 0; }
+    .barcoding-sidebar .research-detail-aside { padding: clamp(18px, 2.1vw, 25px); }
+    .barcoding-sidebar .research-detail-aside h2 { margin-bottom: 10px; }
+    .barcoding-sidebar .research-detail-aside li { padding: 8px 0; line-height: 1.45; }
+    .barcoding-sidebar .research-detail-aside li:last-child { padding-bottom: 0; }
+    .genbank-accessions { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 4px; }
+    .genbank-accessions a { white-space: nowrap; font-size: 13px; }
+    @media (min-width: 761px) {
+      .research-detail-layout.barcoding-layout { grid-template-columns: minmax(0, 1.6fr) minmax(230px, .9fr); align-items: stretch; }
+      .barcoding-sidebar { grid-template-rows: auto 1fr; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -29,7 +42,7 @@
         <h1>DNA Barcoding Across Taxa</h1>
         <p>Genetics and Molecular Biology Lab · Department of Zoology · University of Dhaka</p>
       </header>
-      <div class="research-detail-layout">
+      <div class="research-detail-layout barcoding-layout">
         <article class="research-detail-content">
           <section>
             <h2>Research scope and contribution</h2>
@@ -40,7 +53,7 @@
             <p>These studies led to a first-author publication in the Journal of Advanced Veterinary and Animal Research on the first molecular identification of the cat flea in Bangladesh. A paper I co-authored reporting the first mountain pit viper in the country has been accepted for publication in The Herpetological Bulletin. I shared our mole-cricket molecular identification and phylogenetic findings through an oral presentation at the BCSIR Congress 2023. Of two further manuscripts on new insect records in Bangladesh, one reporting the metallic blue fly <i>Axona chalcopyga</i> from the Sundarbans has been sent for peer review at the <i>Journal of the Entomological Research Society</i> (editorial decision: 9 November 2026). The other manuscript is ready for submission.</p>
           </section>
         </article>
-        <div style="display:grid;gap:24px;min-width:0;align-content:start;">
+        <div class="barcoding-sidebar">
           <aside class="research-detail-aside" aria-label="Research outputs">
             <h2>Research outputs</h2>
             <ul>
@@ -51,12 +64,12 @@
               <li>Actor beetle · Behavior and phylogeny · Ready for submission</li>
             </ul>
           </aside>
-          <aside class="research-detail-aside" aria-label="GenBank contributions">
+          <aside class="research-detail-aside genbank-card" aria-label="GenBank contributions">
             <h2>GenBank Contributions</h2>
             <ul>
-              <li>Cat flea (<i>Ctenocephalides felis</i>) · 16S rRNA<br><a href="https://www.ncbi.nlm.nih.gov/nuccore/OR708655" target="_blank" rel="noopener noreferrer">OR708655 ↗</a></li>
-              <li>Mountain pit viper (<i>Ovophis</i> sp.)<br><a href="https://www.ncbi.nlm.nih.gov/nuccore/PX916878.1?report=genbank" target="_blank" rel="noopener noreferrer">PX916878.1 ↗</a><br><a href="https://www.ncbi.nlm.nih.gov/nuccore/PX761503.1" target="_blank" rel="noopener noreferrer">PX761503.1 ↗</a></li>
-              <li>Metallic blue fly (<i>Axona chalcopyga</i>)<br><a href="https://www.ncbi.nlm.nih.gov/nuccore/PZ556916.1?report=genbank" target="_blank" rel="noopener noreferrer">PZ556916.1 ↗</a><br><a href="https://www.ncbi.nlm.nih.gov/nuccore/PZ428771.1?report=genbank" target="_blank" rel="noopener noreferrer">PZ428771.1 ↗</a></li>
+              <li>Cat flea (<i>Ctenocephalides felis</i>)<div class="genbank-accessions"><a href="https://www.ncbi.nlm.nih.gov/nuccore/OR708655" target="_blank" rel="noopener noreferrer">OR708655 ↗</a></div></li>
+              <li>Mountain pit viper (<i>Ovophis</i> sp.)<div class="genbank-accessions"><a href="https://www.ncbi.nlm.nih.gov/nuccore/PX916878.1?report=genbank" target="_blank" rel="noopener noreferrer">PX916878.1 ↗</a><a href="https://www.ncbi.nlm.nih.gov/nuccore/PX761503.1" target="_blank" rel="noopener noreferrer">PX761503.1 ↗</a></div></li>
+              <li>Metallic blue fly (<i>Axona chalcopyga</i>)<div class="genbank-accessions"><a href="https://www.ncbi.nlm.nih.gov/nuccore/PZ556916.1?report=genbank" target="_blank" rel="noopener noreferrer">PZ556916.1 ↗</a><a href="https://www.ncbi.nlm.nih.gov/nuccore/PZ428771.1?report=genbank" target="_blank" rel="noopener noreferrer">PZ428771.1 ↗</a></div></li>
             </ul>
           </aside>
         </div>
