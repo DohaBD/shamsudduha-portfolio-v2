@@ -2295,3 +2295,65 @@ body.drawer-open {
     grid-template-columns: 1fr;
   }
 }
+
+/* About profile card: name, role and institutional affiliation */
+.about-photo-card .about-profile-details {
+  display: grid;
+  justify-items: center;
+  width: 100%;
+  min-width: 0;
+  gap: 5px;
+  text-align: center;
+}
+
+.about-photo-card .about-profile-kicker {
+  color: var(--brand);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.about-photo-card .about-profile-name {
+  color: var(--ink);
+  font-size: clamp(22px, 2.2vw, 28px);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+}
+
+.about-photo-card .about-profile-role {
+  color: var(--brand-strong);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.about-photo-card .about-profile-affiliation {
+  display: grid;
+  width: 100%;
+  gap: 4px;
+  margin-top: 12px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+
+.about-photo-card .about-profile-affiliation span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.about-photo-card .about-profile-affiliation .about-profile-university {
+  color: var(--ink);
+  font-weight: 750;
+}
+
+.about-photo-card .about-profile-affiliation .about-profile-location {
+  margin-top: 2px;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .about-photo-card {
+    padding: 26px 18px;
+  }
+}
