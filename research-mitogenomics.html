@@ -8,6 +8,18 @@
   <title>Mitochondrial Genomics of Shrimp and Prawns | Md Shamsudduha</title>
   <link rel="stylesheet" href="style.css?v=research-details-1">
   <script src="script.js" defer></script>
+  <style>
+    .mitogenomics-sidebar { display: grid; gap: 16px; min-width: 0; }
+    .mitogenomics-sidebar .research-detail-aside { padding: clamp(18px, 2.1vw, 25px); }
+    .mitogenomics-sidebar .research-detail-aside h2 { margin-bottom: 10px; }
+    .mitogenomics-sidebar .research-detail-aside li { padding: 8px 0; line-height: 1.45; overflow-wrap: anywhere; }
+    .mitogenomics-sidebar .research-detail-aside li:last-child { padding-bottom: 0; }
+    .mitogenomics-data-species { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+    @media (min-width: 761px) {
+      .research-detail-layout.mitogenomics-layout { grid-template-columns: minmax(0, 1.6fr) minmax(230px, .9fr); align-items: stretch; }
+      .mitogenomics-sidebar { grid-template-rows: auto 1fr; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -29,7 +41,7 @@
         <h1>Mitochondrial Genomics of Shrimp and Prawns</h1>
         <p>Genetics and Molecular Biology Lab · Department of Zoology · University of Dhaka</p>
       </header>
-      <div class="research-detail-layout">
+      <div class="research-detail-layout mitogenomics-layout">
         <article class="research-detail-content">
           <section>
             <h2>Background and research objective</h2>
@@ -44,14 +56,26 @@
             <p>The project has yielded several mitogenomes, and I contributed to their assembly, annotation, and sequence analysis. I have a first-author manuscript under review at Mitochondrial DNA Part B. During this project, we also encountered two shrimp species that appear to be new to science. I am now preparing a manuscript describing their morphological and molecular characteristics.</p>
           </section>
         </article>
-        <aside class="research-detail-aside" aria-label="Research outputs">
-          <h2>Research outputs</h2>
-          <ul>
-            <li><i>Palaemon styliferus</i> · Mitogenome submitted to GenBank</li>
-            <li>First-author manuscript · Under review, Mitochondrial DNA Part B</li>
-            <li>Two potentially new shrimp species · Manuscript in preparation</li>
-          </ul>
-        </aside>
+        <div class="mitogenomics-sidebar">
+          <aside class="research-detail-aside" aria-label="Research outputs">
+            <h2>Research outputs</h2>
+            <ul>
+              <li><i>Palaemon styliferus</i> · Mitogenome submitted to GenBank</li>
+              <li>First-author manuscript · Under review, Mitochondrial DNA Part B</li>
+              <li>Two potentially new shrimp species · Manuscript in preparation</li>
+            </ul>
+          </aside>
+          <aside class="research-detail-aside" aria-label="GenBank and sequencing data">
+            <h2>GenBank &amp; Sequencing Data</h2>
+            <p class="mitogenomics-data-species"><i>Palaemon styliferus</i> · Complete mitogenome (15,727 bp)</p>
+            <ul>
+              <li>GenBank · Complete mitochondrial genome<br><a href="https://www.ncbi.nlm.nih.gov/nuccore/PZ955543" target="_blank" rel="noopener noreferrer">PZ955543 ↗</a></li>
+              <li>BioProject<br><a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1531244" target="_blank" rel="noopener noreferrer">PRJNA1531244 ↗</a></li>
+              <li>SRA · Raw sequencing reads<br><a href="https://www.ncbi.nlm.nih.gov/sra/SRR40734987" target="_blank" rel="noopener noreferrer">SRR40734987 ↗</a></li>
+              <li>BioSample<br><a href="https://www.ncbi.nlm.nih.gov/biosample/SAMN63238707" target="_blank" rel="noopener noreferrer">SAMN63238707 ↗</a></li>
+            </ul>
+          </aside>
+        </div>
       </div>
       <nav class="research-detail-nav" aria-label="Research navigation"><a href="./#research">← All research projects</a><a href="./#publications">View publications →</a></nav>
     </div>
