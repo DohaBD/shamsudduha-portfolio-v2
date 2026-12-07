@@ -2343,8 +2343,8 @@ body.drawer-open {
 }
 
 .about-photo-card .about-profile-affiliation .about-profile-university {
-  color: var(--ink);
-  font-weight: 750;
+  color: var(--muted);
+  font-weight: 400;
 }
 
 .about-photo-card .about-profile-affiliation .about-profile-location {
