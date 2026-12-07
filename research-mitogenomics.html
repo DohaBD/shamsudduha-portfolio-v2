@@ -19,6 +19,10 @@
       .research-detail-layout.mitogenomics-layout { grid-template-columns: minmax(0, 1.6fr) minmax(230px, .9fr); align-items: stretch; }
       .mitogenomics-sidebar { grid-template-rows: auto 1fr; }
     }
+    .mitogenomics-bioproject-link { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; margin: 0 0 4px 10px; padding: 7px 12px; border: 1px solid var(--brand); border-radius: 999px; color: var(--brand-strong); font-family: var(--sans, system-ui, sans-serif); font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: normal; text-decoration: none; white-space: nowrap; }
+    .mitogenomics-bioproject-link:hover { background: var(--surface-2, var(--surface)); text-decoration: underline; }
+    .mitogenomics-bioproject-link:focus-visible { outline: 2px solid var(--brand-strong); outline-offset: 3px; }
+    @media (max-width: 480px) { .mitogenomics-bioproject-link { margin: 4px 0 4px 4px; font-size: 12px; padding: 6px 10px; } }
   </style>
 </head>
 <body>
@@ -38,7 +42,7 @@
       <a class="research-back" href="./#research">← All research projects</a>
       <header class="research-detail-heading">
         <p class="section-kicker">Ongoing research · Genomics</p>
-        <h1>Mitochondrial Genomics of Shrimp and Prawns</h1>
+        <h1>Mitochondrial Genomics of Shrimp and Prawns <a class="mitogenomics-bioproject-link" href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1531244" target="_blank" rel="noopener noreferrer" aria-label="BioProject PRJNA1531244 on NCBI (opens in a new tab)">BioProject: PRJNA1531244 <span aria-hidden="true">↗</span></a></h1>
         <p>Genetics and Molecular Biology Lab · Department of Zoology · University of Dhaka</p>
       </header>
       <div class="research-detail-layout mitogenomics-layout">
