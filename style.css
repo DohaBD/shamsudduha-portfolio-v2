@@ -2357,3 +2357,24 @@ body.drawer-open {
     padding: 26px 18px;
   }
 }
+
+/* Individual research project pages */
+.research-details-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; align-self: flex-start; margin-top: 20px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--brand-strong); font-size: 13px; font-weight: 750; text-decoration: none; transition: background 150ms ease, border-color 150ms ease; }
+.research-details-button:hover, .research-details-button:focus-visible { background: var(--surface-2); border-color: var(--brand); }
+.project-featured .research-details-button { color: var(--dark-muted); border-color: rgba(255,255,255,.28); }
+.project-featured .research-details-button:hover, .project-featured .research-details-button:focus-visible { background: rgba(255,255,255,.09); }
+.research-detail { max-width: 1060px; }
+.research-back { display: inline-block; color: var(--brand-strong); font-size: 14px; font-weight: 750; text-decoration: none; margin-bottom: 26px; }
+.research-detail-heading { max-width: 940px; margin-bottom: 34px; }
+.research-detail-heading h1 { font-size: clamp(35px, 5vw, 60px); line-height: 1.12; margin: 10px 0 18px; }
+.research-detail-heading > p { color: var(--muted); }
+.research-detail-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(230px, .8fr); gap: 24px; align-items: start; }
+.research-detail-content, .research-detail-aside { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: clamp(22px, 3vw, 34px); min-width: 0; }
+.research-detail-content section + section { margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--line); }
+.research-detail-content h2, .research-detail-aside h2 { font-family: var(--serif); font-size: 22px; line-height: 1.3; margin: 0 0 14px; }
+.research-detail-content p { color: var(--muted); line-height: 1.8; margin: 0; overflow-wrap: anywhere; }
+.research-detail-aside ul { list-style: none; margin: 0; padding: 0; }
+.research-detail-aside li { color: var(--muted); font-size: 14px; line-height: 1.6; padding: 12px 0; border-top: 1px solid var(--line); }
+.research-detail-aside a, .research-detail-nav a { color: var(--brand-strong); text-underline-offset: 4px; }
+.research-detail-nav { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; font-size: 14px; font-weight: 700; }
+@media (max-width: 760px) { .research-detail-layout { grid-template-columns: minmax(0, 1fr); } }
