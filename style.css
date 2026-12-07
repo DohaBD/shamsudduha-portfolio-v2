@@ -2359,7 +2359,7 @@ body.drawer-open {
 }
 
 /* Individual research project pages */
-.research-details-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; align-self: flex-start; margin: -9px 0 14px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--brand-strong); font-size: 12px; font-weight: 750; line-height: 1.4; text-decoration: none; transition: background 150ms ease, border-color 150ms ease; }
+.research-details-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; vertical-align: middle; margin: 0 0 2px 7px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--brand-strong); font-family: var(--sans, system-ui, sans-serif); font-size: 12px; font-weight: 750; line-height: 1.4; letter-spacing: normal; white-space: nowrap; text-decoration: none; transition: background 150ms ease, border-color 150ms ease; }
 .research-details-button:hover, .research-details-button:focus-visible { background: var(--surface-2); border-color: var(--brand); }
 .project-featured .research-details-button { color: var(--dark-muted); border-color: rgba(255,255,255,.28); }
 .project-featured .research-details-button:hover, .project-featured .research-details-button:focus-visible { background: rgba(255,255,255,.09); }
