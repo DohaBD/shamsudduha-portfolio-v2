@@ -2382,3 +2382,24 @@ body.drawer-open {
 /* Keep the final title word and its details button together. */
 .project-card .research-title-end { white-space: nowrap; }
 @media (max-width: 360px) { .project-card .research-title-end { white-space: normal; } }
+
+/* Make research titles visibly clickable while retaining the separate details button. */
+.project-card .research-project-title {
+  color: #1d4ed8;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-skip-ink: auto;
+}
+[data-theme="dark"] .project-card .research-project-title,
+.project-featured .research-project-title {
+  color: #93c5fd;
+}
+.project-card .research-project-title:hover {
+  text-decoration-thickness: 2px;
+}
+.project-card .research-project-title:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
